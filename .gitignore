@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Secrets (kabhi push nahi karna)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Terraform (Phase 9 ke liye pehle se)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars

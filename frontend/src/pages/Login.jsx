@@ -25,7 +25,7 @@ function Login({ onLogin }) {
   return (
     <div className="min-h-screen bg-gray-100 flex items-center justify-center">
       <form onSubmit={handleSubmit} className="bg-white p-8 rounded-lg shadow w-full max-w-sm space-y-4">
-        <h2 className="text-2xl font-bold text-gray-800">Login (deployed by CI/CD)</h2>
+        <h2 className="text-2xl font-bold text-gray-800">Login (deployed by - CI/CD)</h2>
         {error && <p className="text-red-600 text-sm">{error}</p>}
         <input
           type="email"

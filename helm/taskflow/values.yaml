@@ -1,0 +1,29 @@
+namespace: taskflow
+
+backend:
+  image: ghcr.io/arham2k4/taskflow-backend
+  tag: latest
+  replicas: 2
+  port: 5000
+
+frontend:
+  image: taskflow-frontend
+  tag: k8s
+  pullPolicy: Never
+  replicas: 1
+
+db:
+  image: postgres
+  tag: "16"
+  storage: 1Gi
+
+config:
+  DB_HOST: db
+  DB_PORT: "5432"
+  DB_USER: taskflow
+  DB_NAME: taskflow
+  PORT: "5000"
+
+secret:
+  dbPassword: ""
+  jwtSecret: ""

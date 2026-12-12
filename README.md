@@ -109,13 +109,24 @@ Creates an EC2 instance (Ubuntu 24.04, Docker installed via user_data), a securi
 - **Docker Publish**: builds backend and frontend images and pushes them to GHCR
 - **Deploy**: SSHes into EC2 and runs `docker compose pull && up -d`
 
+> Note: the Deploy job connects to EC2 over SSH. Port 22 is kept closed by default and opened only temporarily for deploys. Planned fix: AWS SSM or a self-hosted runner.
+
 ## Screenshots
 
-| | |
-|---|---|
-| ![Dashboard](docs/screenshots/app-dashboard.png) | ![Actions](docs/screenshots/github-actions.png) |
-| ![Helm](docs/screenshots/helm-list.png) | ![Grafana CPU](docs/screenshots/grafana-cpu.png) |
-| ![Grafana Memory](docs/screenshots/grafana-memory.png) | ![Grafana Network](docs/screenshots/grafana-network.png) |
+### Application dashboard
+![Dashboard](docs/screenshots/app-dashboard.png)
+
+### CI/CD pipeline (GitHub Actions)
+![GitHub Actions](docs/screenshots/github-actions.png)
+
+### Helm releases
+![Helm](docs/screenshots/helm-list.png)
+
+### Monitoring (Grafana)
+![Grafana CPU](docs/screenshots/grafana-cpu.png)
+![Grafana Memory](docs/screenshots/grafana-memory.png)
+![Grafana Network](docs/screenshots/grafana-network.png)
+![Grafana Storage](docs/screenshots/grafana-storage.png)
 
 ## Security Notes
 
